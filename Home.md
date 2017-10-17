@@ -11,6 +11,7 @@ Welcome to the Polaris wiki!
 * Stop-Polaris
 
 ### Request Object
+* $request.QueryParameters
 
 ### Response Object
 * $response.Send
