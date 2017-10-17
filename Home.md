@@ -1,15 +1,5 @@
 Welcome to the Polaris wiki!
 
-### Cmdlets
-* New-DeleteRoute
-* New-GetRoute
-* New-PostRoute
-* New-PutRoute
-* New-StaticRoute
-* New-WebRoute
-* Start-Polaris
-* Stop-Polaris
-
 ### Request Object
 * $request.QueryParameters
 
@@ -20,3 +10,13 @@ Welcome to the Polaris wiki!
 * $response.SetHeader
 * $response.SetStatusCode
 * $response.SetContentType
+
+### Cmdlets
+* New-DeleteRoute
+* New-GetRoute
+* New-PostRoute
+* New-PutRoute
+* New-StaticRoute
+* New-WebRoute
+* Start-Polaris
+* Stop-Polaris
