@@ -9,8 +9,6 @@ Example:
 
 ```PowerShell
 New-GetRoute -Path "/helloworld" -ScriptBlock {
-    param($request,$response);
-
     $response.Send('Hello World!');
 }
 ```
