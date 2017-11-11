@@ -4,7 +4,6 @@ Example:
 
 ```powershell
 New-WebRoute -Path "/hellome" -Method "GET" -ScriptBlock {
-    param($request,$response);
     if ($request.QueryParameters['name']) {
         $response.Send('Hello ' + $request.QueryParameters['name']);
     } else {
