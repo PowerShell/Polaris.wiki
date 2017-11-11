@@ -29,7 +29,6 @@ A shorthand version of doing `New-WebRoute -Method "PUT"`
 ```PowerShell
 # Using a script block
 New-PutRoute -Path "/helloworld" -ScriptBlock {
-param($request,$response);
    $response.Send('Hello World');
 }
 
