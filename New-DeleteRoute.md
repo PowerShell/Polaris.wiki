@@ -31,7 +31,6 @@ A shorthand version of doing `New-WebRoute -Method "DELETE"`
 ```PowerShell
 # Using a script block
 New-DeleteRoute -Path "/helloworld" -ScriptBlock {
-param($request,$response);
    $response.Send('Hello World');
 }
 
