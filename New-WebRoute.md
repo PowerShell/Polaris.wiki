@@ -31,7 +31,6 @@ This cmdlet defines an HTTP route that your server will listen for.
 ```PowerShell
 # Using a script block
 New-WebRoute -Path "/helloworld" -Method "GET" -ScriptBlock {
-param($request,$response);
     $response.Send('Hello World');
 }
 
