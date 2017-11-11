@@ -30,7 +30,6 @@ A shorthand version of doing New-WebRoute -Method "GET"
 ```PowerShell
 # Using a script block
 New-GetRoute -Path "/helloworld" -ScriptBlock {
-param($request,$response);
    $response.Send('Hello World');
 }
 
