@@ -29,7 +29,6 @@ A shorthand version of doing `New-WebRoute -Method "POST"`
 ```PowerShell
 # Using a script block
 New-PostRoute -Path "/helloworld" -ScriptBlock {
-param($request,$response);
    $response.Send('Hello World');
 }
 
