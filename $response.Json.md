@@ -9,7 +9,6 @@ Example:
 
 ```PowerShell
 New-GetRoute -Path "/helloworld" -ScriptBlock {
-    
     $json = @{ wow = "hey" }
 
     $response.Json((ConvertTo-Json $json));
