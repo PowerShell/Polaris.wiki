@@ -1,4 +1,5 @@
-Welcome to the Polaris wiki!
+Welcome to the Polaris wiki! You should also checkout the offical docs site:
+https://powershell.github.io/Polaris/
 
 ### Request Object
 * $request.QueryParameters
